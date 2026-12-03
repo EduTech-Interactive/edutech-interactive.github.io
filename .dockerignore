@@ -21,6 +21,7 @@ node_modules
 dist
 build
 coverage
+sheet-sync
 
 # Docker files themselves
 
