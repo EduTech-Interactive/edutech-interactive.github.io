@@ -1,0 +1,30 @@
+# Version control & editor files
+
+.git
+.gitignore
+.github
+.vscode
+.idea
+
+# Secrets & local environment files (CRITICAL)
+
+.env
+.env.\*
+!.env.example
+
+# Dependencies & build artifacts (rebuilt cleanly inside Linux container)
+
+node_modules
+.venv
+**pycache**
+\*.pyc
+dist
+build
+coverage
+
+# Docker files themselves
+
+Dockerfile*
+docker-compose*
+.dockerignore
+README.md
