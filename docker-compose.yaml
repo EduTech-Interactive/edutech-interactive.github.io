@@ -1,0 +1,30 @@
+services:
+  fullstack-dev:
+    build:
+      context: .
+      dockerfile: Dockerfile.dev
+    ports:
+      - "8080:8080"
+      # - "<API_DEV_PORT>:<API_DEV_PORT>"
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      - NODE_ENV=development
+      # - PORT=<API_DEV_PORT>
+    develop:
+      watch:
+        - action: sync
+          path: ./lab-site
+          target: /app/lab-site
+          ignore:
+            - node_modules/
+        # - action: sync
+        #   path: ./<BACKEND_DIR>
+        #   target: /app/<BACKEND_DIR>
+        #   ignore:
+        #     - node_modules/
+        - action: rebuild
+          path: ./lab-site/package.json
+        # - action: rebuild
+        #   path: ./<BACKEND_DIR>/package.json
