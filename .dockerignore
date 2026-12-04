@@ -9,15 +9,12 @@
 # Secrets & local environment files (CRITICAL)
 
 .env
-.env.\*
+.env.*
 !.env.example
 
 # Dependencies & build artifacts (rebuilt cleanly inside Linux container)
 
 node_modules
-.venv
-**pycache**
-\*.pyc
 dist
 build
 coverage
