@@ -1,5 +1,8 @@
 # syntax=docker/dockerfile:1
 
+# NOTE: I am keeping certain parts commented out for now, as they will be adding a backend for Account services on this main website
+# so I need to keep them for future reference. I will uncomment them when I add the backend services.
+
 FROM oven/bun:1.4.5-slim
 WORKDIR /app
 
