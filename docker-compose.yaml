@@ -1,3 +1,8 @@
+# Docker Compose configuration file for development environment
+#
+# NOTE: I am keeping certain parts commented out for now, as they will be adding a backend for Account services on this main website
+# so I need to keep them for future reference. I will uncomment them when I add the backend services.
+
 services:
   fullstack-dev:
     build:
