@@ -1,24 +1,15 @@
 import { createRoute } from '@tanstack/react-router'
 import { rootRoute } from './root'
-import Homepage from '../components/homepage/homepage'
-import Partners from '../components/partners/partners'
-import Resources from '../components/resources/resources'
-import ResearchProjects from '../components/research-projects/research-approach'
-import { About } from '../components/about/about'
-import GenAiApps from '../components/gen-ai-apps/gen-ai-apps'
-import Blog from '../components/blog/blog'
-import Podcasts from '../components/podcasts/podcasts'
-import Publications from '../components/publications/publications'
-import GamesAndSimulations from '../components/games-and-simulations/games-and-simulations'
-// import Arcana from '../components/games-and-simulations/games/arcana'
-// import BioBot from '../components/games-and-simulations/games/biobot'
-// import ClassBuild from '../components/games-and-simulations/games/classbuild'
-// import DivideAndConquer from '../components/games-and-simulations/games/divide-and-conquer'
-// import MicroMedics from '../components/games-and-simulations/games/micromedics'
-// import VectorShock from '../components/games-and-simulations/games/vector-shock'
-// import CrisprSim from '../components/games-and-simulations/games/crispr-sim'
-// import GeneDoom from '../components/games-and-simulations/games/gene-doom'
-// import EarthCodex from '../components/games-and-simulations/games/earth-codex'
+import Homepage from '../pages/home/home-page'
+import Partners from '../pages/partners/partners-page'
+import Resources from '../pages/resources/resources-page'
+import ResearchProjects from '../pages/research-projects/research-projects-page'
+import { About } from '../pages/about/about-page'
+import GenAiApps from '../pages/gen-ai-apps/gen-ai-apps-page'
+import Blog from '../pages/blog/blog-page'
+import Podcasts from '../pages/podcasts/podcasts-page'
+import Publications from '../pages/publications/publications-page'
+import GamesAndSimulations from '../pages/games-and-simulations/games-and-simulations-page'
 
 export const PATHS = 
 {
@@ -33,20 +24,6 @@ export const PATHS =
   PARTNERS: '/partners',
   ABOUT: '/about',
 } as const;
-
-export const GAME_PATHS = 
-{
-  BIOBOT: "/biobot",
-  CM_SIM: "/class-build",
-  DIVIDE_AND_CONQUER: "/divide-and-conquer",
-  ARCANA: "/arcana",
-  GENE_DOOM: "/gene-doom",
-  EARTH_CODEX: "/earth-codex",
-  MICRO_MEDICS: "/micro-medics",
-  VECTOR_SHOCK: "/vector-shock",
-  CRISPR_SIM: "/crispr-sim",
-} as const;
-
 
 declare module '@tanstack/react-router' 
 {
@@ -81,108 +58,6 @@ export const routeDefinitions = [
     path: PATHS.GAMES_AND_SIMULATIONS,
     component: GamesAndSimulations,
   }),
-
-  //Subpaths
-  // //arcana game
-  // createRoute({
-  //   getParentRoute: () => rootRoute,
-  //   path: PATHS.GAMES_AND_SIMULATIONS + GAME_PATHS.ARCANA,
-  //   staticData: 
-  //   {
-  //     hideFooter: true
-  //   },
-  //   component: Arcana
-  // }),
-
-  // createRoute({
-  //   getParentRoute: () => rootRoute,
-  //   path: PATHS.GAMES_AND_SIMULATIONS + GAME_PATHS.EARTH_CODEX,
-  //   staticData: 
-  //   {
-  //     hideFooter: true
-  //   },
-  //   component: EarthCodex
-  // }),
-
-
-  // //gene doom game
-  // createRoute({
-  //   getParentRoute: () => rootRoute,
-  //   path: PATHS.GAMES_AND_SIMULATIONS + GAME_PATHS.GENE_DOOM,
-  //   staticData: 
-  //   {
-  //     hideFooter: true
-  //   },
-  //   component: GeneDoom
-  // }),
-
-  // //biobot game
-  // createRoute({
-  //   getParentRoute: () => rootRoute,
-  //   path: PATHS.GAMES_AND_SIMULATIONS + GAME_PATHS.BIOBOT,
-  //   staticData: 
-  //   {
-  //     hideFooter: true
-  //   },
-  //   component: BioBot,
-  // }),
-
-  // //cm sim
-  //   createRoute({
-  //   getParentRoute: () => rootRoute,
-  //   path: PATHS.GAMES_AND_SIMULATIONS + GAME_PATHS.CM_SIM,
-  //   staticData: 
-  //   {
-  //     hideFooter: true
-  //   },
-  //   component: ClassBuild,
-  // }),
-
-  // //divide and conquer
-  // createRoute({
-  //   getParentRoute: () => rootRoute,
-  //   path: PATHS.GAMES_AND_SIMULATIONS + GAME_PATHS.DIVIDE_AND_CONQUER,
-  //   staticData: 
-  //   {
-  //     hideFooter: true
-  //   },
-  //   component: DivideAndConquer,
-  // }),
-
-  // //micromedics
-  // createRoute({
-  //   getParentRoute: () => rootRoute,
-  //   path: PATHS.GAMES_AND_SIMULATIONS + GAME_PATHS.MICRO_MEDICS,
-  //   staticData: 
-  //   {
-  //     hideFooter: true
-  //   },
-  //   component: MicroMedics,
-  // }),
-
-  // //vector shock
-  // createRoute({
-  //   getParentRoute: () => rootRoute,
-  //   path: PATHS.GAMES_AND_SIMULATIONS + GAME_PATHS.VECTOR_SHOCK,
-  //   staticData: 
-  //   {
-  //     hideFooter: true
-  //   },
-  //   component: VectorShock,
-  // }),
-
-  // //crispr sim
-  // createRoute({
-  //   getParentRoute: () => rootRoute,
-  //   path: PATHS.GAMES_AND_SIMULATIONS + GAME_PATHS.CRISPR_SIM,
-  //   staticData: 
-  //   {
-  //     hideFooter: true
-  //   },
-  //   component: CrisprSim,
-  // }),
-
-  //===================
 
   //genai apps
   createRoute({
