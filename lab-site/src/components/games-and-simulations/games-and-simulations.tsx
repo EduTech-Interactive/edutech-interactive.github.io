@@ -13,8 +13,6 @@ import microMedicsImgSrc from "/img/games-and-simulations/micromedics.webp";
 import geneDoomImgSrc from "/img/games-and-simulations/genedoom.webp";
 import earthCodexImgSrc from "/img/games-and-simulations/earthcodex.webp";
 
-// import { GAME_PATHS, PATHS } from "../../routes/pages";
-
 const GamesAndSimulations = () => {
     const { t } = useTranslation();
 
