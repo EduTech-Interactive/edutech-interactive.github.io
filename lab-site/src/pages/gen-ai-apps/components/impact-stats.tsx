@@ -8,31 +8,31 @@ const ImpactStats = () => {
   const statsConfig = [
     {
       id: 1,
-      key: "studentsSupported",
+      key: "studentsSupported" as const,
       icon: <Users className="w-8 h-8 md:w-10 md:h-10 text-edu-blue-600" />,
       textColor: "text-[#5B42B9]",
     },
     {
       id: 2,
-      key: "educatorsEngaged",
+      key: "educatorsEngaged" as const,
       icon: <GraduationCap className="w-8 h-8 md:w-10 md:h-10 text-[#1E9E74]" />,
       textColor: "text-[#1E9E74]",
     },
     {
       id: 3,
-      key: "institutionsInvolved",
+      key: "institutionsInvolved" as const,
       icon: <Building2 className="w-8 h-8 md:w-10 md:h-10 text-edu-blue-400" />,
       textColor: "text-[#2563EB]",
     },
     {
       id: 4,
-      key: "researchProjects",
+      key: "researchProjects" as const,
       icon: <BookOpen className="w-8 h-8 md:w-10 md:h-10 text-edu-gold-400" />,
       textColor: "text-[#1E293B]", 
     },
     {
       id: 5,
-      key: "fundingReceived",
+      key: "fundingReceived" as const,
       icon: (
         <div className="flex items-center justify-center w-10 h-10 md:w-12 md:h-12 rounded-full bg-[#A855F7]">
           <DollarSign className="w-6 h-6 text-white" />

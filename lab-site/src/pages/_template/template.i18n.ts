@@ -1,12 +1,14 @@
 // Translations for the "template" namespace. Use with useTranslation('template').
-// Keep the en and fr keys identical.
-export default {
-  "en": {
-    "title": "Page title",
-    "description": "Page description."
-  },
-  "fr": {
-    "title": "Titre de la page",
-    "description": "Description de la page."
-  }
+// `fr` is typed from `en`, so a key missing from either language is a type error.
+
+const en = {
+  "title": "Page title",
+  "description": "Page description."
 };
+
+const fr: typeof en = {
+  "title": "Titre de la page",
+  "description": "Description de la page."
+};
+
+export default { en, fr };

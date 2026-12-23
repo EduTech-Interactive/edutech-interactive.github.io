@@ -16,8 +16,10 @@ import podcasts from '../pages/podcasts/podcasts.i18n';
 import publications from '../pages/publications/publications.i18n';
 import researchProjects from '../pages/research-projects/research-projects.i18n';
 import resources from '../pages/resources/resources.i18n';
+// Registered only so the template page type-checks. Nothing routes to it.
+import template from '../pages/_template/template.i18n';
 
-const namespaces = {
+export const namespaces = {
   common,
   home,
   about,
@@ -29,6 +31,7 @@ const namespaces = {
   publications,
   researchProjects,
   resources,
+  template,
 };
 
 const languages = ['en', 'fr'] as const;

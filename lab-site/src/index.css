@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Inder&family=Inter:wght@400;700&family=Open+Sans:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inder&family=Inter:wght@400;700&family=Roboto:wght@400;500;700&family=Open+Sans:wght@400;700&display=swap');
 @import "tailwindcss";
 
 @theme {
@@ -28,7 +28,30 @@
   --color-edu-gold-400: hsl(38, 95%, 55%);   
   --color-edu-gold-600: hsl(35, 90%, 35%);  
 
+  /* Semantic tokens: use these in rebuilt pages, not palette shades or hex values.
+     TODO(home rebuild): set final values from the mockup. */
+  --color-surface:       var(--color-edu-slate-200);
+  --color-surface-raised: #ffffff;
+  --color-ink:           var(--color-edu-navy-600);
+  --color-ink-muted:     var(--color-edu-slate-600);
+  --color-primary:       var(--color-edu-blue-400);
+  --color-primary-hover: var(--color-edu-blue-600);
+  --color-accent:        var(--color-edu-purple-400);
+  --color-highlight:     var(--color-edu-gold-400);
+
   --font-nav: 'Inter', sans-serif;
   --font-body: 'Inder', sans-serif;
   --font-heading: 'Roboto', sans-serif;
+}
+
+/* Site-wide defaults, so pages don't have to add font classes to every element.
+   A class on an element (e.g. font-nav) still overrides these. */
+@layer base {
+  body {
+    font-family: var(--font-body);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+  }
 }

@@ -1,6 +1,7 @@
 import { useTranslation } from "react-i18next";
 import heroBg from "/img/games-and-simulations/hero.webp";
 import { GameCard } from "./components/game-card";
+import type translations from "./games-and-simulations.i18n";
 
 //individual image src
 import biorobotImgSrc from "/img/games-and-simulations/biorobot.webp";
@@ -121,8 +122,11 @@ const GamesAndSimulations = () => {
 
 export default GamesAndSimulations;
 
+// Only real game keys are allowed, so the t() calls above are type-checked
+type GameKey = keyof typeof translations.en.gameData;
+
 interface GameData
 {
-  jsonKey: string,
+  jsonKey: `gameData.${GameKey}`,
   imgSrc: string
 }

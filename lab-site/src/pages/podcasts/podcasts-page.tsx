@@ -33,7 +33,7 @@ const Podcasts = () => {
       audioSrc: episode2Audio,
       imageSrc: episode2Img
     },
-  ]
+  ] as const
 
   return (
     <>
