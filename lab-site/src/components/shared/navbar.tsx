@@ -5,7 +5,7 @@ import { useTranslation } from 'react-i18next'
 
 const Navbar: React.FC = () => {
   const [isHamburgerMenuOpen, setIsHamburgerMenuOpen] = useState(false)
-  const { i18n, t } = useTranslation();
+  const { i18n, t } = useTranslation('common');
 
   const changeLanguage = (e: React.ChangeEvent<HTMLSelectElement>) => 
   {
@@ -14,16 +14,16 @@ const Navbar: React.FC = () => {
 
 
   const navLinks = [
-    { to: '/', label: t("nav.homeLink") },
-    { to: '/research-projects', label: t("nav.researchProjectsLink") },
-    { to: '/games-and-simulations', label: t("nav.gamesAndSimulationsLink") },
-    { to: '/gen-ai-apps', label: t("nav.genAiAppsLink") },
-    //{ to: '/resources', label: t("nav.resourcesLink") },
-    { to: '/blog', label: t("nav.blogLink")},
-    { to: '/podcast', label: t("nav.podcastLink")},
-    { to: '/publications', label: t("nav.publicationsLink") },
-    { to: '/about', label: t("nav.aboutLink") },
-    { to: '/partners', label: t("nav.partnersLink") },
+    { to: '/', label: t("homeLink") },
+    { to: '/research-projects', label: t("researchProjectsLink") },
+    { to: '/games-and-simulations', label: t("gamesAndSimulationsLink") },
+    { to: '/gen-ai-apps', label: t("genAiAppsLink") },
+    //{ to: '/resources', label: t("resourcesLink") },
+    { to: '/blog', label: t("blogLink")},
+    { to: '/podcast', label: t("podcastLink")},
+    { to: '/publications', label: t("publicationsLink") },
+    { to: '/about', label: t("aboutLink") },
+    { to: '/partners', label: t("partnersLink") },
   ];
 
 
