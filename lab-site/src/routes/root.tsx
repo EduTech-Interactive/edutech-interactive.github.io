@@ -17,11 +17,14 @@ function RootLayout() {
 
 
   return (
-    <>
+    // full-height column, so the footer sits at the bottom of the window even on short pages
+    <div className="flex min-h-screen flex-col">
       <Navbar />
-      <Outlet />
+      <div className="flex-1">
+        <Outlet />
+      </div>
       {!hideFooter && <Footer />}
       <ToastContainer />
-    </>
+    </div>
   )
 }

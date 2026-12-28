@@ -47,6 +47,10 @@
   --color-nav-cta-hover:  hsl(22, 85%, 32%);
   --color-nav-cta-border: hsl(40 90% 70% / 0.25);
 
+  /* Footer: shares nav-ink and nav-accent with the top bar */
+  --color-footer:       hsl(205, 78%, 11%);
+  --color-footer-muted: hsl(200, 40%, 80%);
+
   /* Coloured letters of the EDUQLASSE wordmark */
   --color-logo-orange: hsl(22, 85%, 58%);
   --color-logo-gold:   hsl(40, 90%, 58%);
