@@ -63,10 +63,6 @@ export const routeDefinitions = [
   createRoute({
     getParentRoute: () => rootRoute,
     path: PATHS.GEN_AI_APPS,
-    staticData: 
-    {
-      hideFooter: true
-    },
     component: GenAiApps,
   }),
 

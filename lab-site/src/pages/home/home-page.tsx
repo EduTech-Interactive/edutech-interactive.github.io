@@ -8,7 +8,7 @@ const Homepage = () => {
     return (
         <>
             <section 
-            className="relative w-full min-h-[450px] md:min-h-[500px] lg:min-h-[550px] flex items-center bg-cover bg-center bg-no-repeat overflow-hidden px-6 sm:px-12 md:px-20 lg:px-32 py-16 text-white"
+            className="relative w-full min-h-[450px] md:min-h-[500px] lg:min-h-[550px] flex items-center bg-cover bg-center bg-no-repeat overflow-hidden px-6 sm:px-12 md:px-20 lg:px-32 pt-36 pb-16 text-white"
             style={{ backgroundImage: `url('${homepageBg}')` }}
             >
                 {/*left side has content, right side has empty space to show the background.*/}
