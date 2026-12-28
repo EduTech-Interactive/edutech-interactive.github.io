@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Inder&family=Inter:wght@400;700&family=Roboto:wght@400;500;700&family=Open+Sans:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inder&family=Inter:wght@400;500;600;700;800&family=Roboto:wght@400;500;700&family=Open+Sans:wght@400;700&display=swap');
 @import "tailwindcss";
 
 @theme {
@@ -39,7 +39,20 @@
   --color-accent:        var(--color-edu-purple-400);
   --color-highlight:     var(--color-edu-gold-400);
 
-  --font-nav: 'Inter', sans-serif;
+  /* Top bar */
+  --color-nav:            hsl(205, 75%, 17%);
+  --color-nav-ink:        hsl(200, 45%, 95%);
+  --color-nav-accent:     hsl(40, 90%, 62%);
+  --color-nav-cta:        hsl(22, 85%, 40%);
+  --color-nav-cta-hover:  hsl(22, 85%, 32%);
+  --color-nav-cta-border: hsl(40 90% 70% / 0.25);
+
+  /* Coloured letters of the EDUQLASSE wordmark */
+  --color-logo-orange: hsl(22, 85%, 58%);
+  --color-logo-gold:   hsl(40, 90%, 58%);
+  --color-logo-blue:   hsl(200, 70%, 62%);
+
+  --font-nav:'Inter', sans-serif;
   --font-body: 'Inder', sans-serif;
   --font-heading: 'Roboto', sans-serif;
 }

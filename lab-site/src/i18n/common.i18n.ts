@@ -4,14 +4,18 @@
 const en = {
   "homeLink": "Home",
   "researchProjectsLink": "Research Projects",
-  "gamesAndSimulationsLink": "Games and Simulations",
+  "gamesAndSimulationsLink": "Games & Simulations",
   "genAiAppsLink": "GenAI Apps",
   "resourcesLink": "Resources",
   "blogLink": "Blogs",
   "podcastLink": "Podcast",
   "publicationsLink": "Publications",
   "partnersLink": "Partners",
-  "aboutLink": "About"
+  "aboutLink": "About",
+  "mediaMenu": "Media",
+  "homeAriaLabel": "EduQlasse home",
+  "languageLabel": "Language",
+  "menuToggleLabel": "Toggle menu"
 };
 
 const fr: typeof en = {
@@ -24,7 +28,11 @@ const fr: typeof en = {
   "podcastLink": "Balado",
   "publicationsLink": "Publications",
   "partnersLink": "Partenaires",
-  "aboutLink": "À propos"
+  "aboutLink": "À propos",
+  "mediaMenu": "Médias",
+  "homeAriaLabel": "Accueil EduQlasse",
+  "languageLabel": "Langue",
+  "menuToggleLabel": "Ouvrir ou fermer le menu"
 };
 
 export default { en, fr };
