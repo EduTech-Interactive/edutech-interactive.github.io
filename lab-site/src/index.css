@@ -54,11 +54,16 @@
   /* Dark blue sections, same blue as the top bar */
   --color-deep:     var(--color-nav);
   --color-deep-ink: var(--color-nav-ink);
+  --color-deep-ink-muted: var(--color-footer-muted);
+
+  /* Top of a PageHero picture, behind the see-through top bar */
+  --color-hero-shade: hsl(224, 68%, 47%);
 
   /* Light cards and bands that sit next to the dark blue sections */
   --color-paper:           hsl(180, 4%, 95%);
   --color-paper-ink:       var(--color-nav);
   --color-paper-ink-muted: hsl(205, 25%, 30%);
+  --color-paper-accent:    hsl(22, 85%, 36%);
 
   /* Main call-to-action, same orange as the top bar's Partners button */
   --color-cta:        var(--color-nav-cta);

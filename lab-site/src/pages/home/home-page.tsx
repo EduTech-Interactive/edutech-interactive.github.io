@@ -30,7 +30,7 @@ const Homepage = () => {
                     {/*btns*/}
                     <div className="flex flex-col sm:flex-row gap-4 sm:gap-6 pt-4 w-full sm:w-auto justify-center lg:justify-start">
                         
-                        <Link to="/projects">
+                        <Link to="/research-projects">
                             <Button>
                                 {t("projectsBtn")}
                             </Button>

@@ -6,7 +6,20 @@ const en = {
     "title": "The research behind the games.",
     "subtitle": "Our games are built on studies of how students learn. See what the research found and how it shaped what you play."
   },
-  "gameIndexLabel": "Games on this page",
+  "slideshowLabel": "The games and their research",
+  "previousGame": "Previous game",
+  "nextGame": "Next game",
+  "basedOnLabel": "Based on this research",
+  "readPaper": "Read the paper",
+  "foundHeading": "What the research found",
+  "shapedHeading": "How it shaped the game",
+  "viewGame": "View {{title}}",
+  "createdBy": "Created by {{author}}",
+  "more": {
+    "title": "Want to read more?",
+    "description": "Articles and other writing by Dr. Neerusha Gokool and the team are on the Publications page.",
+    "button": "Go to Publications"
+  },
   // Text in [brackets] is temporary: replace it with the real paper and findings before launch.
   "games": {
     "bioBot": {
@@ -53,7 +66,20 @@ const fr: typeof en = {
     "title": "La recherche derrière les jeux.",
     "subtitle": "Nos jeux s’appuient sur des études portant sur la façon dont les étudiants apprennent. Découvrez ce que la recherche a révélé et comment elle a façonné nos jeux."
   },
-  "gameIndexLabel": "Jeux présentés sur cette page",
+  "slideshowLabel": "Les jeux et la recherche qui les sous-tend",
+  "previousGame": "Jeu précédent",
+  "nextGame": "Jeu suivant",
+  "basedOnLabel": "Fondé sur cette recherche",
+  "readPaper": "Lire l’article",
+  "foundHeading": "Ce que la recherche a révélé",
+  "shapedHeading": "Comment elle a façonné le jeu",
+  "viewGame": "Voir {{title}}",
+  "createdBy": "Créé par {{author}}",
+  "more": {
+    "title": "Envie d’en lire plus?",
+    "description": "Les articles et autres textes de Neerusha Gokool, Ph. D., et de l’équipe se trouvent sur la page Publications.",
+    "button": "Voir les publications"
+  },
   // Text in [brackets] is temporary: replace it with the real paper and findings before launch.
   "games": {
     "bioBot": {

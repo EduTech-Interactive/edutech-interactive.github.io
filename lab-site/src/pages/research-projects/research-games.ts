@@ -13,6 +13,8 @@ export interface ResearchGame {
   /** Used in the page link, e.g. /research-projects#biobot */
   id: string;
   imageSrc: string;
+  /** Link to the paper. Until it is set, "Read the paper" shows but can't be clicked */
+  paperUrl?: string;
 }
 
 /**

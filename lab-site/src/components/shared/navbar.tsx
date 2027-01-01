@@ -78,7 +78,7 @@ const Navbar: React.FC = () => {
           <span className="block size-13 rounded-[14px] bg-white p-[5px] shadow-[0_6px_16px_-6px_rgb(0_0_0/0.35)]">
             <img src={logo} alt="" className="size-full object-contain" />
           </span>
-          <span className="whitespace-nowrap text-xl font-extrabold tracking-[0.08em] max-[440px]:hidden">
+          <span className="whitespace-nowrap text-xl font-extrabold tracking-[0.08em] max-sm:hidden">
             <span className="text-logo-orange">E</span>
             <span className="text-logo-gold">D</span>
             <span className="text-logo-blue">U</span>
