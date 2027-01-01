@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { Link, useLocation } from "@tanstack/react-router";
+import { Link, useMatches } from "@tanstack/react-router";
 import { ChevronDown, Menu, X } from "lucide-react";
 import { useTranslation } from "react-i18next";
 import logo from "/img/shared/logo.webp";
@@ -20,9 +20,7 @@ const Navbar: React.FC = () => {
   const [isMediaOpen, setIsMediaOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
   const { i18n, t } = useTranslation("common");
-  const isHome = useLocation({
-    select: (location) => location.pathname === "/",
-  });
+  const isFloating = useMatches().some((m) => m.staticData?.floatingNavbar);
 
   useEffect(() => {
     const onScroll = () => setIsScrolled(window.scrollY > 24);
@@ -36,7 +34,6 @@ const Navbar: React.FC = () => {
     { to: "/research-projects", label: t("researchProjectsLink") },
     { to: "/games-and-simulations", label: t("gamesAndSimulationsLink") },
     { to: "/gen-ai-apps", label: t("genAiAppsLink") },
-    //{ to: '/resources', label: t("resourcesLink") },
     { to: "/publications", label: t("publicationsLink") },
   ];
   const mediaLinks = [
@@ -46,14 +43,15 @@ const Navbar: React.FC = () => {
   const aboutLink = { to: "/about", label: t("aboutLink") };
   const partnersLink = { to: "/partners", label: t("partnersLink") };
 
-  // On the homepage the bar floats over the hero, see-through until you scroll.
+  // On pages with a hero image (`staticData: { floatingNavbar: true }` on the route) the bar
+  // floats over the image, see-through until you scroll.
   // Other pages have light backgrounds, so there it is always solid and takes up space.
-  const isTransparent = isHome && !isScrolled;
+  const isTransparent = isFloating && !isScrolled;
 
   return (
     <nav
       className={`
-        ${isHome ? "fixed inset-x-0" : "sticky"} top-0 z-50 px-[clamp(24px,8vw,128px)] min-[1320px]:px-[clamp(32px,calc((100vw-1256px)/2),128px)] font-nav text-white transition-[background-color,box-shadow] duration-300
+        ${isFloating ? "fixed inset-x-0" : "sticky"} top-0 z-50 page-gutter font-nav text-white transition-[background-color,box-shadow] duration-300
         ${isTransparent ? "" : "bg-nav/88 shadow-[0_10px_30px_-12px_rgb(0_0_0/0.45)] backdrop-blur-[14px]"}
       `}
       // close the menu when escape is pressed, so that keyboard users can get out of it, also good for when the topbar uses the hamburger menu
@@ -80,7 +78,7 @@ const Navbar: React.FC = () => {
           <span className="block size-13 rounded-[14px] bg-white p-[5px] shadow-[0_6px_16px_-6px_rgb(0_0_0/0.35)]">
             <img src={logo} alt="" className="size-full object-contain" />
           </span>
-          <span className="whitespace-nowrap text-xl font-extrabold tracking-[0.08em] max-[440px]:hidden">
+          <span className="whitespace-nowrap text-xl font-extrabold tracking-[0.08em] max-sm:hidden">
             <span className="text-logo-orange">E</span>
             <span className="text-logo-gold">D</span>
             <span className="text-logo-blue">U</span>

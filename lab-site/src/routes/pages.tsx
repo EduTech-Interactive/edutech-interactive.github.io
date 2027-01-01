@@ -2,7 +2,6 @@ import { createRoute } from '@tanstack/react-router'
 import { rootRoute } from './root'
 import Homepage from '../pages/home/home-page'
 import Partners from '../pages/partners/partners-page'
-import Resources from '../pages/resources/resources-page'
 import ResearchProjects from '../pages/research-projects/research-projects-page'
 import { About } from '../pages/about/about-page'
 import GenAiApps from '../pages/gen-ai-apps/gen-ai-apps-page'
@@ -17,7 +16,6 @@ export const PATHS =
   RESEARCH_PROJECTS: '/research-projects',
   GAMES_AND_SIMULATIONS: '/games-and-simulations',
   GEN_AI_APPS: '/gen-ai-apps',
-  RESOURCES: '/resources',
   BLOG: '/blog',
   PODCAST: '/podcast',
   PUBLICATIONS: '/publications',
@@ -30,6 +28,8 @@ declare module '@tanstack/react-router'
   interface StaticDataRouteOption 
   {
     hideFooter?: boolean
+    /** Navbar floats over the page's hero image, see-through until you scroll */
+    floatingNavbar?: boolean
   }
 }
 
@@ -40,7 +40,8 @@ export const routeDefinitions = [
   createRoute({
     getParentRoute: () => rootRoute,
     path: PATHS.HOME,
-    component: Homepage
+    component: Homepage,
+    staticData: { floatingNavbar: true },
   }),
 
   //research projects
@@ -48,6 +49,7 @@ export const routeDefinitions = [
     getParentRoute: () => rootRoute,
     path: PATHS.RESEARCH_PROJECTS,
     component: ResearchProjects,
+    staticData: { floatingNavbar: true },
   }),
 
   //games and simulations
@@ -64,13 +66,6 @@ export const routeDefinitions = [
     getParentRoute: () => rootRoute,
     path: PATHS.GEN_AI_APPS,
     component: GenAiApps,
-  }),
-
-  //resources
-  createRoute({
-    getParentRoute: () => rootRoute,
-    path: PATHS.RESOURCES,
-    component: Resources,
   }),
 
   //blog

@@ -51,6 +51,25 @@
   --color-footer:       hsl(205, 78%, 11%);
   --color-footer-muted: hsl(200, 40%, 80%);
 
+  /* Dark blue sections, same blue as the top bar */
+  --color-deep:     var(--color-nav);
+  --color-deep-ink: var(--color-nav-ink);
+  --color-deep-ink-muted: var(--color-footer-muted);
+
+  /* Top of a PageHero picture, behind the see-through top bar */
+  --color-hero-shade: hsl(224, 68%, 47%);
+
+  /* Light cards and bands that sit next to the dark blue sections */
+  --color-paper:           hsl(180, 4%, 95%);
+  --color-paper-ink:       var(--color-nav);
+  --color-paper-ink-muted: hsl(205, 25%, 30%);
+  --color-paper-accent:    hsl(22, 85%, 36%);
+
+  /* Main call-to-action, same orange as the top bar's Partners button */
+  --color-cta:        var(--color-nav-cta);
+  --color-cta-hover:  var(--color-nav-cta-hover);
+  --color-cta-border: var(--color-nav-cta-border);
+
   /* Coloured letters of the EDUQLASSE wordmark */
   --color-logo-orange: hsl(22, 85%, 58%);
   --color-logo-gold:   hsl(40, 90%, 58%);
@@ -59,6 +78,15 @@
   --font-nav:'Inter', sans-serif;
   --font-body: 'Inder', sans-serif;
   --font-heading: 'Roboto', sans-serif;
+}
+
+/* Space on the left and right of the page. The navbar and <Container> share it so they line up. */
+@utility page-gutter {
+  padding-inline: clamp(24px, 8vw, 128px);
+
+  @media (width >= 1320px) {
+    padding-inline: clamp(32px, calc((100vw - 1256px) / 2), 128px);
+  }
 }
 
 /* Site-wide defaults, so pages don't have to add font classes to every element.
