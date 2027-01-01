@@ -2,10 +2,25 @@ import { CheckCircle2, ChevronRight } from 'lucide-react';
 import { Button } from '../../components/shared/ui/button';
 import { Link } from '@tanstack/react-router';
 import { useTranslation } from 'react-i18next';
+import PageLayout from '../../components/shared/page-layout';
+import PageHero from '../../components/shared/page-hero';
+import GameIndex from './components/game-index';
+import heroImg from '/img/homepage/homepage.webp';
 
 const ResearchProjects = () => {
   const { t } = useTranslation('researchProjects');
   return (
+    <PageLayout fullWidth>
+      <PageHero
+        title={t('hero.title')}
+        subtitle={t('hero.subtitle')}
+        imageSrc={heroImg}
+        imagePosition="72.5% 50%"
+      >
+        <GameIndex />
+      </PageHero>
+
+    {/*TODO: old page content, replaced by the game sections in the next step*/}
     <div className="flex flex-col items-center justify-center w-full max-w-5xl mx-auto p-6 font-body text-edu-blue-600">
       {/*title*/}
       <h2 className="text-2xl md:text-3xl font-bold font-heading mb-6 tracking-wide text-center">
@@ -65,6 +80,7 @@ const ResearchProjects = () => {
         </Link>
       </div>
     </div>
+    </PageLayout>
   );
 };
 

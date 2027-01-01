@@ -30,6 +30,8 @@ declare module '@tanstack/react-router'
   interface StaticDataRouteOption 
   {
     hideFooter?: boolean
+    /** Navbar floats over the page's hero image, see-through until you scroll */
+    floatingNavbar?: boolean
   }
 }
 
@@ -40,7 +42,8 @@ export const routeDefinitions = [
   createRoute({
     getParentRoute: () => rootRoute,
     path: PATHS.HOME,
-    component: Homepage
+    component: Homepage,
+    staticData: { floatingNavbar: true },
   }),
 
   //research projects
@@ -48,6 +51,7 @@ export const routeDefinitions = [
     getParentRoute: () => rootRoute,
     path: PATHS.RESEARCH_PROJECTS,
     component: ResearchProjects,
+    staticData: { floatingNavbar: true },
   }),
 
   //games and simulations

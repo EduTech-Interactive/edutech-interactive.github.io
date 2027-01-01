@@ -9,7 +9,9 @@ import type { ReactNode } from 'react';
  *   </section>
  */
 export const Container = ({ children, className = '' }: { children: ReactNode; className?: string }) => (
-  <div className={`mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8 ${className}`}>{children}</div>
+  <div className="page-gutter w-full">
+    <div className={`mx-auto w-full max-w-7xl ${className}`}>{children}</div>
+  </div>
 );
 
 interface PageLayoutProps {
