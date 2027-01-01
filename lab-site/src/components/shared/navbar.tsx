@@ -34,7 +34,6 @@ const Navbar: React.FC = () => {
     { to: "/research-projects", label: t("researchProjectsLink") },
     { to: "/games-and-simulations", label: t("gamesAndSimulationsLink") },
     { to: "/gen-ai-apps", label: t("genAiAppsLink") },
-    //{ to: '/resources', label: t("resourcesLink") },
     { to: "/publications", label: t("publicationsLink") },
   ];
   const mediaLinks = [

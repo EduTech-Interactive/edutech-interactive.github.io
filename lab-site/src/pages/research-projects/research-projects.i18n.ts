@@ -45,22 +45,7 @@ const en = {
       "found": "[Temporary text. Two or three plain sentences on the main finding: what the study looked at, who took part, and what it showed about how students learn this topic.]",
       "shaped": "[Temporary text. Two or three sentences that link the finding to something players can see, such as a level, a mechanic or the way feedback is given.]"
     }
-  },
-  "title": "Research Projects",
-  "desc": "EDUQLASSE adopts a <b>design-based and applied research approach</b>, combining theory, practice, and iterative evaluation in authentic teaching contexts.",
-  "items": {
-    "process": {
-      "step1": "Design",
-      "step2": "Implementation",
-      "step3": "Evaluation"
-    },
-    "collaboration": "Interdisciplinary Collaboration",
-    "methodology": {
-      "type": "Interdisciplinary",
-      "setting": "Classroom-based Research"
-    }
-  },
-  "hubBtnText": "View Resources"
+  }
 };
 
 const fr: typeof en = {
@@ -107,22 +92,7 @@ const fr: typeof en = {
       "found": "[Texte temporaire. Deux ou trois phrases simples sur le résultat principal : ce que l’étude a examiné, qui y a participé et ce qu’elle a montré sur la façon dont les étudiants apprennent ce sujet.]",
       "shaped": "[Texte temporaire. Deux ou trois phrases qui relient ce résultat à un élément visible dans le jeu, comme un niveau, une mécanique ou la façon de donner de la rétroaction.]"
     }
-  },
-  "title": "Nos projets de recherche",
-  "desc": "EDUQLASSE adopte une approche de recherche <b>appliquée et axée sur la conception, combinant théorie, pratique et évaluation</b> itérative dans des contextes d'enseignement authentiques.",
-  "items": {
-    "process": {
-      "step1": "Conception",
-      "step2": "Mise en œuvre",
-      "step3": "Évaluation"
-    },
-    "collaboration": "Collaboration interdisciplinaire",
-    "methodology": {
-      "type": "Interdisciplinaire",
-      "setting": "Recherche en milieu scolaire"
-    }
-  },
-  "hubBtnText": "Voir les Ressources"
+  }
 };
 
 export default { en, fr };

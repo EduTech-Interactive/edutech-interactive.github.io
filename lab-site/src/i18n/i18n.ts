@@ -15,7 +15,6 @@ import partners from '../pages/partners/partners.i18n';
 import podcasts from '../pages/podcasts/podcasts.i18n';
 import publications from '../pages/publications/publications.i18n';
 import researchProjects from '../pages/research-projects/research-projects.i18n';
-import resources from '../pages/resources/resources.i18n';
 // Registered only so the template page type-checks. Nothing routes to it.
 import template from '../pages/_template/template.i18n';
 
@@ -30,7 +29,6 @@ export const namespaces = {
   podcasts,
   publications,
   researchProjects,
-  resources,
   template,
 };
 
